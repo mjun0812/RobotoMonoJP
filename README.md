@@ -9,8 +9,7 @@ Roboto Mono と日本語フォントを合成し、Nerd Fonts の glyph を追�
 macOS の場合は Homebrew で全 family を一括インストールできます。
 
 ```bash
-brew tap mjun0812/roboto-mono-jp
-brew install --cask font-roboto-mono-jp
+brew install --cask mjun0812/tap/font-roboto-mono-jp
 ```
 
 個別ダウンロード: <https://github.com/mjun0812/RobotoMonoJP/releases>
